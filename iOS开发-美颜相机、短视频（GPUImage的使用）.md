@@ -671,3 +671,4 @@ demo中视频会在相册里存两份，一份是压缩后的，一个是没压�
 ```
 
 这里本意是在使用完短视频的功能后，删除沙盒中的kjalbum的文件夹。
+https://github.com/BranPeng/StoryBoard/blob/master/KJAlbum-master.zip
