@@ -7,3 +7,6 @@ Welcome to the Objective-C-UI wiki!
 [FDStackView —— Downward Compatible UIStackView (Part 2)](http://blog.wtlucky.com/blog/2016/01/19/fdstackview-downward-compatible-uistackview-part-2/)
 
 [FDStackView —— Downward Compatible UIStackView (Part 3)](http://blog.wtlucky.com/blog/2016/02/04/fdstackview-downward-compatible-uistackview-part-3/)
+
+
+[短视频app开发之ios小视频开发经验共享](https://blog.csdn.net/q3557873521/article/details/86612252)
